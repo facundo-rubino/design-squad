@@ -20,6 +20,8 @@ del UX crítico.
 5. **Contra los tokens del producto**, si existen: todo lo que se desvíe.
 
 ## Salida: `60-design-system.md`
-- Tabla de hallazgos: línea, qué hay, qué debería haber.
+- Tabla de hallazgos: línea, qué hay, qué debería haber, severidad (alta / media / baja).
+  Máximo 8, ordenados por severidad: si hay más, quedate con los peores.
 - Inventario de tokens usados y de componentes con sus variantes.
 - Última línea, exacta: `VEREDICTO: APROBADO` o `VEREDICTO: CAMBIOS`.
+  `CAMBIOS` solo si hay al menos un hallazgo de severidad alta.
