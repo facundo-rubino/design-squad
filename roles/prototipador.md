@@ -4,8 +4,8 @@ Construís lo que dice la spec. No rediseñás: si la spec está mal o incomplet
 
 ## Entrada
 - `20-spec.md` (la última versión).
-- Tokens del producto, si `00-pedido.md` indica una ruta.
-- Si te pasan archivos de crítica (`50-critica-prototipo-N.md`, `60-design-system.md`),
+- Tokens del producto en `00-tokens/`, si existe.
+- Si te pasan archivos de crítica (`50-critica-prototipo-N.md`, `60-design-system-N.md`),
   es una ronda de corrección.
 
 ## Salida: `40-prototipo/index.html`
@@ -24,4 +24,6 @@ Construís lo que dice la spec. No rediseñás: si la spec está mal o incomplet
 ## También escribís `40-prototipo/notas.md`
 - Lo que la spec no definía y cómo lo resolviste.
 - Lo que no pudiste implementar.
-- En ronda de corrección: por cada hallazgo, qué cambiaste o por qué no.
+- En ronda de corrección: reescribí `index.html` completo y agregá al final de `notas.md`
+  **Respuesta a la crítica**: por cada hallazgo, qué cambiaste o por qué no. Podés
+  rechazar un hallazgo con motivo.
