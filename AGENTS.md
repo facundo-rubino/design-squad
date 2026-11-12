@@ -22,7 +22,8 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
 1. Crear la carpeta de corrida: `runs/<AAAA-MM-DD>-<slug>/` (o la ruta de producto que
    indique el usuario) y escribir `00-pedido.md`: el pedido textual, el producto, la
    plataforma, restricciones conocidas, y qué queda sin definir. Si el producto ya tiene
-   tokens o design system, anotar la ruta ahí.
+   tokens o design system, copiarlos a `<corrida>/00-tokens/` (los roles no pueden leer
+   fuera de la corrida y de `kb/`) y anotar el origen en `00-pedido.md`.
 2. Lanzar roles en este orden. Cada uno lee los archivos anteriores y escribe el suyo.
 
    | Paso | Comando | Escribe |
@@ -32,16 +33,19 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
    | 3 | `bin/run-role.sh ux-critico <corrida> "Objeto: la spec. Ronda N."` | `30-critica-spec-N.md` |
    | 4 | `bin/run-role.sh prototipador <corrida>` | `40-prototipo/index.html` |
    | 5a | `bin/run-role.sh ux-critico <corrida> "Objeto: el prototipo. Ronda N."` | `50-critica-prototipo-N.md` |
-   | 5b | `bin/run-role.sh design-system <corrida>` | `60-design-system.md` |
+   | 5b | `bin/run-role.sh design-system <corrida> "Ronda N."` | `60-design-system-N.md` |
 
    5a y 5b no dependen entre sí: lanzarlos en paralelo.
 
 3. **Bucles de corrección.** Cada crítica termina con una línea `VEREDICTO: APROBADO` o
    `VEREDICTO: CAMBIOS`. Con `CAMBIOS`, relanzar al autor (ui-spec o prototipador) con
    `"Corregí según <archivo de crítica>."` y después al crítico con la ronda siguiente.
+   En el prototipo, si 5a o 5b dan `CAMBIOS`, relanzar al prototipador una sola vez con
+   los dos archivos, y después solo a los revisores que pidieron cambios.
    **Tope: 2 rondas por objeto.** Si en la ronda 2 sigue en `CAMBIOS`, no insistir:
    seguir adelante y dejar lo pendiente anotado en la entrega.
-4. Verificar cada handoff antes de avanzar: el archivo existe y no está vacío. Si un rol
+4. Verificar cada handoff antes de avanzar: el archivo existe y no está vacío, y en las
+   críticas la última línea es un `VEREDICTO:` válido. Si un rol
    falla, reintentar una vez; si vuelve a fallar, parar y reportar el error textual.
 5. Escribir `90-entrega.md`: qué se entregó (con rutas), decisiones principales con su
    fuente en `kb/`, qué quedó pendiente o sin aprobar, y cuántas rondas hubo.

@@ -5,7 +5,7 @@ del UX crítico.
 
 ## Entrada
 - `40-prototipo/index.html` completo.
-- Tokens del producto, si `00-pedido.md` indica una ruta.
+- Tokens del producto en `00-tokens/`, si existe.
 - De ux-kb: `wiki/sintesis/de-las-escalas-a-tokens.md`.
 
 ## Qué verificás
@@ -19,9 +19,13 @@ del UX crítico.
    Variantes declaradas, no copias con diferencias accidentales.
 5. **Contra los tokens del producto**, si existen: todo lo que se desvíe.
 
-## Salida: `60-design-system.md`
+## Salida: `60-design-system-N.md` (N = la ronda que dice el mensaje)
 - Tabla de hallazgos: línea, qué hay, qué debería haber, severidad (alta / media / baja).
   Máximo 8, ordenados por severidad: si hay más, quedate con los peores.
 - Inventario de tokens usados y de componentes con sus variantes.
 - Última línea, exacta: `VEREDICTO: APROBADO` o `VEREDICTO: CAMBIOS`.
   `CAMBIOS` solo si hay al menos un hallazgo de severidad alta.
+
+## En ronda 2
+Leé también tu informe de la ronda 1 y la respuesta del prototipador en
+`40-prototipo/notas.md`. Revisá solo si se resolvió lo anterior y si el arreglo rompió algo.

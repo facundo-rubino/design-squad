@@ -22,7 +22,8 @@ Sos el rol '$role' del design squad. NO sos el líder: no coordines ni lances ot
 
 Tu definición de rol está en: $root/roles/$role.md — leela primero y seguila.
 Carpeta de corrida (tu directorio actual, único lugar donde escribís): $run
-Base de conocimiento UX, solo lectura: $UXKB
+Base de conocimiento UX ("ux-kb" en tu rol), solo lectura: $UXKB
+Escribí solo los archivos de salida de tu rol. Los de otros roles son de solo lectura.
 
 Escribí los archivos en español, en prosa normal y completa, sin estilo telegráfico.
 No hagas preguntas: si falta información, decidí, y anotá el supuesto en tu salida.
