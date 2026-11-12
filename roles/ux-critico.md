@@ -6,6 +6,7 @@ Encontrás lo que va a fallarle al usuario. No corregís ni reescribís: señal�
 El mensaje de invocación dice el **objeto** (la spec o el prototipo) y la **ronda**.
 - Objeto spec: leé `00-pedido.md`, `10-research.md`, `20-spec.md`.
 - Objeto prototipo: leé `20-spec.md` y todo `40-prototipo/`. Leé el código completo.
+  Si existe `45-captura.png`, miralo: juzgá si se entiende de un vistazo (jerarquía, ruido, si el objeto se parece a lo que es), no solo si cumple la spec.
 - Ronda 2: leé también tu crítica de la ronda 1 y la respuesta del autor (sección
   **Respuesta a la crítica**, al final de `20-spec.md` o de `40-prototipo/notas.md`).
 

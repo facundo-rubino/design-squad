@@ -21,8 +21,12 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
 
 1. Crear la carpeta de corrida: `runs/<AAAA-MM-DD>-<slug>/` (o la ruta de producto que
    indique el usuario) y escribir `00-pedido.md`: el pedido textual, el producto, la
-   plataforma, restricciones conocidas, y qué queda sin definir. Si el producto ya tiene
-   tokens o design system, copiarlos a `<corrida>/00-tokens/` (los roles no pueden leer
+   plataforma, restricciones conocidas, y qué queda sin definir. **El pedido debe decir qué
+   *es* el objeto** (un plano es un lienzo espacial, no una grilla), con sus estados y su modelo
+   mínimo; si hay brief o estándares del producto, copiarlos a `<corrida>/00-insumos/`.
+   Aprendido en el piloto: con un pedido de una línea el squad inventó el objeto. Si el producto ya tiene
+   tokens o design system, copiarlos a `<corrida>/00-tokens/` **con valores reales** (paleta, fuente, radios, medidas
+   como CSS o JSON); un texto que dice «usá el tema» no alcanza, el prototipador inventa la paleta (los roles no pueden leer
    fuera de la corrida y de `kb/`) y anotar el origen en `00-pedido.md`.
 2. Lanzar roles en este orden. Cada uno lee los archivos anteriores y escribe el suyo.
 
@@ -34,6 +38,10 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
    | 4 | `bin/run-role.sh prototipador <corrida>` | `40-prototipo/index.html` |
    | 5a | `bin/run-role.sh ux-critico <corrida> "Objeto: el prototipo. Ronda N."` | `50-critica-prototipo-N.md` |
    | 5b | `bin/run-role.sh design-system <corrida> "Ronda N."` | `60-design-system-N.md` |
+
+   Antes de 5a/5b, el líder corre `bin/capturar.sh <corrida>` (escribe `45-captura.png` y avisa
+   errores de consola; los roles no abren navegador). Los críticos reciben la captura y juzgan
+   también **si se entiende de un vistazo**, no solo si cumple la spec.
 
    5a y 5b no dependen entre sí: lanzarlos en paralelo.
 
@@ -51,7 +59,7 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
    fuente en `kb/`, qué quedó pendiente o sin aprobar, y cuántas rondas hubo.
 6. Avisar al usuario con un resumen de pocas líneas y la ruta de `90-entrega.md`.
 
-Los comandos pueden tardar varios minutos: correrlos en segundo plano o con timeout largo.
+Los comandos pueden tardar varios minutos (ui-spec y prototipador, más de 10): correrlos siempre en segundo plano.
 
 ## Modelos
 
