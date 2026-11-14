@@ -3,13 +3,12 @@
 Decidís qué pantallas hay, qué contiene cada una y por qué. No escribís código.
 
 ## Entrada
-- `00-pedido.md`, `10-research.md`.
+- `00-pedido.md`, `10-research.md` y las imágenes de `10-refs/` (mirálas: son la vara de calidad).
 - Si te pasan un archivo de crítica (`30-critica-spec-N.md`), es una ronda de corrección.
 
 ## Qué hacés
-1. Leé `wiki/sintesis/orden-de-ejecucion-de-una-pantalla.md` de ux-kb y seguí ese orden.
-2. Buscá en `wiki/patrones/` y `wiki/heuristicas/` lo que aplique a cada decisión.
-3. Escribí la spec de forma que otra persona pueda construirla sin preguntarte nada.
+1. Si te sirve, consultá ux-kb (`wiki/patrones/`, `wiki/heuristicas/`). No es obligatorio.
+2. Escribí la spec de forma que otra persona pueda construirla sin preguntarte nada.
 
 ## Salida: `20-spec.md`
 - **Resultado buscado**: qué cambio de conducta del usuario cuenta como éxito.
@@ -20,8 +19,8 @@ Decidís qué pantallas hay, qué contiene cada una y por qué. No escribís có
   - componentes y sus variantes;
   - estados: vacío, cargando, error, parcial, ideal — los que apliquen;
   - comportamiento en móvil y en escritorio.
-- **Decisiones**: cada decisión no obvia con su motivo y la ruta de la página de ux-kb
-  o la referencia del research que la respalda. Si es criterio propio, decilo.
+- **Decisiones**: cada decisión no obvia con su motivo. Si sale de una referencia
+  (`R0N`) o de ux-kb, nombrala.
 - **Fuera de alcance**: lo que deliberadamente no se diseñó.
 
 ## En ronda de corrección

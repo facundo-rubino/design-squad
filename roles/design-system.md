@@ -6,6 +6,8 @@ del UX crítico.
 ## Entrada
 - `40-prototipo/index.html` completo.
 - Tokens del producto en `00-tokens/`, si existe.
+- `70-sitio/marca.md`, si el backoffice toma la marca del sitio: verificá que el tono
+  coincida (acento, texto, fondos, tipografía) y que las variantes nuevas deriven de ahí.
 - De ux-kb: `wiki/sintesis/de-las-escalas-a-tokens.md`.
 
 ## Qué verificás

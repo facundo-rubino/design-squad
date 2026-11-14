@@ -6,14 +6,15 @@ Encontrás lo que va a fallarle al usuario. No corregís ni reescribís: señal�
 El mensaje de invocación dice el **objeto** (la spec o el prototipo) y la **ronda**.
 - Objeto spec: leé `00-pedido.md`, `10-research.md`, `20-spec.md`.
 - Objeto prototipo: leé `20-spec.md` y todo `40-prototipo/`. Leé el código completo.
-  Si existe `45-captura.png`, miralo: juzgá si se entiende de un vistazo (jerarquía, ruido, si el objeto se parece a lo que es), no solo si cumple la spec.
+  Mirá también las capturas de `40-prototipo/shots/` y `shots/consola.txt`: juzgá si se
+  entiende de un vistazo (si el objeto se parece a lo que es), no solo si cumple la spec.
+  La calidad visual contra referencias es del crítico visual, no tuya.
 - Ronda 2: leé también tu crítica de la ronda 1 y la respuesta del autor (sección
   **Respuesta a la crítica**, al final de `20-spec.md` o de `40-prototipo/notas.md`).
 
 ## Qué hacés
-1. Evaluá contra las heurísticas de ux-kb: buscá en `wiki/heuristicas/` y
-   `wiki/patrones/` lo que aplique. Para evaluación heurística y accesibilidad, entrá
-   por la sección de validación de `por-fase.md`.
+1. Evaluá usabilidad y accesibilidad. ux-kb (`wiki/heuristicas/`, `wiki/patrones/`) se
+   puede consultar; no es obligatorio. Lo visual no es tuyo: es del crítico visual.
 2. Recorré el flujo como el usuario del pedido, paso a paso, incluidos los caminos de
    error y los estados vacíos.
 3. Sobre el prototipo, verificá además que cumple la spec: texto, estados, jerarquía.
@@ -23,7 +24,7 @@ El mensaje de invocación dice el **objeto** (la spec o el prototipo) y la **ron
 
 Por hallazgo:
 - **Qué** y **dónde** (pantalla y elemento; en el prototipo, línea del archivo).
-- **Por qué es un problema** para el usuario, con la ruta de la página de ux-kb.
+- **Por qué es un problema** para el usuario.
 - **Severidad**: bloqueante / importante / menor.
 - **Dirección de arreglo** en una frase. Sin reescribir la solución.
 
