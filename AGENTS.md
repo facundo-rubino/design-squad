@@ -44,6 +44,17 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
    | 5b | `bin/run-role.sh critico-visual <corrida> "Objeto: el prototipo. Ronda N."` | `55-critica-visual-N.md` |
    | 5c | `bin/run-role.sh design-system <corrida> "Ronda N."` | `60-design-system-N.md` |
 
+   **Simulación de usuarios** (opcional, requiere el plugin `user-simulation` instalado):
+   después de aprobar el prototipo, o cuando el usuario lo pida.
+
+   | Paso | Comando | Escribe |
+   |---|---|---|
+   | 6 | `bin/run-role.sh sim-usuarios <corrida> "Ronda N."` | `80-simulacion-N.md`, `80-simulacion/` |
+
+   No tiene veredicto: termina en `INSIGHTS: <n>`. No dispara bucles; sus insights van a
+   `90-entrega.md`. Suelto, mientras el usuario diseña en local:
+   `bin/simular.sh <url> [corrida] ["Alcance: flujo. Tarea: ..."]`.
+
    **Carril sitio**, si el pedido incluye el sitio público del negocio (casi siempre):
    corre en paralelo con los pasos 2 a 5, después de research.
 
@@ -73,7 +84,7 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
    críticas la última línea es un `VEREDICTO:` válido. Si un rol
    falla, reintentar una vez; si vuelve a fallar, parar y reportar el error textual.
 5. Escribir `90-entrega.md`: qué se entregó (con rutas), decisiones principales con su
-   motivo, los puntajes visuales de la última ronda, la línea `GATE:` del sitio, qué quedó pendiente o sin aprobar, y cuántas rondas hubo.
+   motivo, los puntajes visuales de la última ronda, los insights de simulación si hubo, la línea `GATE:` del sitio, qué quedó pendiente o sin aprobar, y cuántas rondas hubo.
 6. Avisar al usuario con un resumen de pocas líneas y la ruta de `90-entrega.md`.
 
 Los comandos pueden tardar varios minutos (ui-spec y prototipador, más de 10): correrlos siempre en segundo plano.
