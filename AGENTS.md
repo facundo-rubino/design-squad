@@ -31,6 +31,9 @@ El líder coordina y no diseña. No escribe la spec ni el prototipo ni las crít
    roles no leen fuera de la corrida, `kb/` y las skills que su reparto habilita). Anotar el
    origen en `00-pedido.md`. Sin marca propia, anotar de dónde la saca el backoffice:
    `Marca del backoffice: del sitio` (por defecto) o `propia` si el usuario lo pide.
+   **Conocimiento:** leer `kb/ux/por-fase.md`, ubicar en qué fases cae el pedido y anotar en
+   `00-pedido.md`, por rol, las 3 a 5 páginas de `kb/ux/` que aplican. Así cada rol entra
+   directo a lo que le sirve y no recorre el wiki entero.
 2. Lanzar roles en este orden. Cada uno lee los archivos anteriores y escribe el suyo.
 
    | Paso | Comando | Escribe |
